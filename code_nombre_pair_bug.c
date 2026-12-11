@@ -6,7 +6,7 @@ int main(void) {
     printf("Nombres pairs :\n");
     for (int i = 0; i < 5; i++) {
         /* BUG : % 2 == 1 affiche les nombres impairs au lieu des pairs */
-        if (tab[i] % 2 == 1) {
+        if (tab[i] % 2 == 0) {
             printf("%d\n", tab[i]);
         }
     }
