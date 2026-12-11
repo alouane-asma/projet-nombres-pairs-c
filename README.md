@@ -14,10 +14,3 @@ L'objectif du programme est de parcourir un tableau d'entiers et d'afficher **le
 
 - `code_nombre_pair_bug.c` : version initiale illustrant l'erreur de condition (`% 2 == 1`).
 - `code_nombre_pair_sans_bug.c` : version corrigée affichant les nombres pairs (`% 2 == 0`).
-
-
-
-
-```bash
-gcc -Wall -Wextra code_nombre_pair_sans_bug.c -o nombres_pairs
-./nombres_pairs
